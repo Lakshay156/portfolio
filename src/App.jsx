@@ -170,7 +170,7 @@ function App() {
                 <span className="tag">MongoDB</span>
                 <span className="tag">Tailwind</span>
               </div>
-              <a href="#" className="btn btn-outline" style={{padding: '0.4rem 0.8rem', fontSize: '0.9rem'}}>
+              <a href="https://reportit-ten.vercel.app/" className="btn btn-outline" style={{padding: '0.4rem 0.8rem', fontSize: '0.9rem'}}>
                 <ExternalLink size={18}/> Live Demo
               </a>
             </motion.div>
