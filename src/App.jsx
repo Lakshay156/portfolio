@@ -187,6 +187,7 @@ function App() {
                 <span className="tag">MySQL</span>
                 <span className="tag">JavaScript</span>
               </div>
+              
             </motion.div>
 
             <motion.div className="glass-card project-card" variants={fadeInUp}>
@@ -201,6 +202,9 @@ function App() {
                 <span className="tag">MySQL</span>
                 <span className="tag">InfinityFree</span>
               </div>
+               <a href="https://github.com/Lakshay156/Booknest" className="btn btn-outline" style={{padding: '0.4rem 0.8rem', fontSize: '0.9rem'}}>
+                <ExternalLink size={18}/> GitHub Repo
+              </a>
             </motion.div>
 
           </motion.div>
