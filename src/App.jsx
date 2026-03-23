@@ -197,7 +197,7 @@ function App() {
                 Online Book Lending Platform. Designed and developed a fully functional platform with complete user authentication, borrowing workflow, and payment tracking. Built admin dashboard.
               </p>
               <div className="project-tech">
-                <span className="tag">React JS</span>
+                <span className="tag">HTML/CSS</span>
                 <span className="tag">PHP</span>
                 <span className="tag">MySQL</span>
                 <span className="tag">InfinityFree</span>
